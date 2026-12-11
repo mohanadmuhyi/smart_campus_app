@@ -9,6 +9,25 @@ A Flutter-based mobile application that helps students manage their academic sch
 * **Profile**: Edit student information and profile picture
 * **Theme**: Light and dark mode
 ## Screenshots
+
+### Login
+![Login](screenshots/login.jpeg)
+
+### Home
+![Home](screenshots/home.jpeg)
+
+### Schedule
+![Schedule](screenshots/schedule.jpeg)
+
+### Weather
+![Weather](screenshots/weather.jpeg)
+
+### Profile
+![Profile](screenshots/profile.jpeg)
+
+### Dark Mode
+![Dark Mode](screenshots/dark_mode.jpeg)
+
 ## Technologies Used
 | Technology |          Usage                    |
 | ---------- | ----------------------------------|
