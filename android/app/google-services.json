@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1031662082784",
+    "firebase_url": "https://smart-campus-99f62-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "smart-campus-99f62",
+    "storage_bucket": "smart-campus-99f62.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031662082784:android:5fdd87425c4571c22c4e85",
+        "android_client_info": {
+          "package_name": "com.example.smart_campus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTPoD4fRBOIkrrXtw3MvMXCw19DCwymeA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
