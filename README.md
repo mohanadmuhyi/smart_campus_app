@@ -75,7 +75,7 @@ smart_campus/
 ### 2. Clone the Repository 
 Open CMD or PowerShell and execute:
 ```
-git clone https://github.com/mohanadmuhyi/smart_campus.git
+git clone https://github.com/mohanadmuhyi/smart_campus_app.git
 ```
 Navigate to the project directory:
 ```
