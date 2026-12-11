@@ -79,7 +79,7 @@ git clone https://github.com/mohanadmuhyi/smart_campus_app.git
 ```
 Navigate to the project directory:
 ```
-cd smart_campus
+cd smart_campus_app
 ```
 ### 3. Install dependencies
 ```
